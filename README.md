@@ -38,7 +38,7 @@ Outside work, I build full-stack apps and developer tools, including **Midway Me
 | Project | Explore |
 | :--- | :--- |
 | 📍 **Midway Meet**<br>Finds fair meeting spots for two to four people by ranking venues with Google Maps travel times and expected traffic. | [Live App](https://midwaymeet.vercel.app/) |
-| 💄 **Order Management for Makeup Artists**<br>An installable web app for bookings, service catalogs, deposits, and balances, with WhatsApp reminders and CSV exports. | [Live App · Sign-in required](https://order-management-coral.vercel.app/) · [Code](https://github.com/kushgit9842/Order-Management) |
+| 👉 **Order Management for Makeup Artists**<br>An installable web app for bookings, service catalogs, deposits, and balances, with WhatsApp reminders and CSV exports. | [Live App · Sign-in required](https://order-management-coral.vercel.app/) · [Code](https://github.com/kushgit9842/Order-Management) |
 | 🗄️ **SQL Server MCP**<br>Lets AI assistants inspect SQL Server schemas and run read-only queries with configurable row limits and timeouts. | [Code](https://github.com/kushgit9842/MCP_MS_SQL) |
 | 🛒 **GreenCart**<br>A grocery delivery app with product browsing, cart management, Stripe checkout, and order tracking. | [Live App](https://greencart-seven-zeta.vercel.app/) · [Code](https://github.com/kushgit9842/greencart) |
 | 🔄 **LeetCode Sync Engine**<br>A Chrome extension that syncs LeetCode submissions to GitHub and organizes solutions by topic. | [Code](https://github.com/kushgit9842/Leetcode-Sync-Engine) |
