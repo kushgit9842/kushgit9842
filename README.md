@@ -2,6 +2,7 @@
 
 **Software Engineer at Celebal Technologies**  
 Backend Development · Applied AI · Full-Stack Engineering
+**Open to remote Software Engineering roles** · Jaipur, India · US time-zone overlap
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://per-sonal.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kushagra1212)
@@ -20,7 +21,7 @@ Outside work, I build full-stack apps and developer tools, including **Midway Me
 
 - Built a question-answering pipeline for fleet and vessel data that routes queries between vector search and SQL. Added parallel retrieval, a second retrieval pass when evidence is incomplete, and automated answer evaluation.
 - Built nine query tools for structured data and scoped Redis cache entries by tenant and role to keep responses isolated.
-- Developed an Azure OpenAI workflow that flags ambiguous engineering requirements, classifies them, and generates test intents. Added Pydantic validation and a Streamlit dashboard for reviewer follow-up and traceability.
+- Developed an Azure OpenAI workflow that flags ambiguous engineering requirements, classifies them, and generates test intents. Added Pydantic validation and a Streamlit dashboard for reviewer follow-up and traceability.  Automated initial review of 300+ automotive requirements, cutting 4–5 days of manual work to under 15 minutes.
 
 **Stack** · Python · SQL · Redis · Azure OpenAI · Pydantic · Streamlit
 
